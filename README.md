@@ -1,5 +1,8 @@
 # Agitate
 
+> [!WARNING]
+> **Moved to [c0dorna/agitate.nvim](https://github.com/c0dorna/agitate.nvim).** This repository is archived and gets no more updates. Change `paulo-granthon/agitate.nvim` to `c0dorna/agitate.nvim` in your plugin spec; lazy.nvim switches over on the next `:Lazy update`.
+
 Advanced Git and GitHub abstractions for Neovim.
 
 ## Features
